@@ -2,8 +2,8 @@
 // Always declare structs/classes here, 
 // then define them in .cpp files.
 
-#ifndef HOUSE_HPP
-#define HOUSE_HPP
+#ifndef ROOM_HPP
+#define ROOM_HPP
 
 #include <string>
 #include "json.hpp"
